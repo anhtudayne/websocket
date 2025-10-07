@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Support Chat</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+    <div id="username-page">
+        <div class="username-page-container">
+            <div class="welcome-icon">💬</div>
+            <h1 class="title">Customer Support Chat</h1>
+            <p class="subtitle">Kết nối với đội hỗ trợ khách hàng của chúng tôi</p>
+            <form id="usernameForm" name="usernameForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Nhập tên của bạn..." autocomplete="off" class="form-control" required />
+                </div>
+                <div class="form-group">
+                    <button type="submit" class="accent username-submit">🚀 Tham gia Chat</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div id="chat-page" class="hidden">
+        <div class="chat-container">
+            <div class="chat-header">
+                <h2>💬 Customer Support Chat</h2>
+                <div class="user-info">
+                    <span class="status-indicator">🟢</span>
+                    <span id="connected-user-fullname"></span>
+                </div>
+            </div>
+            <div class="connecting">
+                <div class="loading-spinner"></div>
+                Đang kết nối...
+            </div>
+            <ul id="messageArea">
+
+            </ul>
+            <form id="messageForm" name="messageForm">
+                <div class="form-group">
+                    <div class="input-group clearfix">
+                        <input type="text" id="message" placeholder="💭 Nhập tin nhắn..." autocomplete="off" class="form-control"/>
+                        <button type="submit" class="primary">📤 Gửi</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sockjs-client/1.6.1/sockjs.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/stomp.js/2.3.3/stomp.min.js"></script>
+    <script src="/js/main.js"></script>
+</body>
+</html>
